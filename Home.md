@@ -21,4 +21,4 @@ Go to the main hibernate-audit directory which contains the pom.xml file and exe
 
 `mvn clean install`
 
-For more information about how to execute the build (including different options like skip the test cases) please check Maven site.
+For more information about how to execute the build (including different options like skip the test cases) please check [Maven site](http://maven.apache.org/).
