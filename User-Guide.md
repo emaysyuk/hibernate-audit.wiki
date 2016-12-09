@@ -78,3 +78,5 @@ Register `com.googlecode.hibernate.audit.listener.AuditListener` as a listerner 
 ```
 
 # HBA-Specific Properties
+
+https://code.google.com/archive/p/hibernate-audit/wikis/HibernateAuditUserGuide.wiki
